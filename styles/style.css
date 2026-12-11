@@ -16,10 +16,12 @@
 .page {
   min-inline-size: 320px;
   min-block-size: 100dvb;
+
   background-color: var(--bg-color, #fff);
   background-image: var(--bg-image);
   background-size: cover;
   background-attachment: fixed;
+
   color: var(--main-color, #000);
   font-family: var(--font, Arial, sans-serif);
   line-height: normal;
@@ -32,6 +34,7 @@
 
 .container {
   inline-size: var(--card-inline-size, min(100%, 700px));
+
   margin: 0 auto;
 }
 
@@ -39,9 +42,13 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+
   padding-block: clamp(120px, 10vw, 136px) 23px;
+
   border: 2px solid var(--main-color, #000);
+
   background-color: var(--bg-color, #fff);
+
   font-family: var(--font-accent, 'Courier New', monospace);
   text-transform: uppercase;
 }
@@ -53,40 +60,53 @@
 
 .header__logo {
   margin-block-end: 20px;
+
   font-size: clamp(3.0625rem, 2.7104rem + 1.5023vw, 4.0625rem);
   text-decoration: none;
 }
 
 .header__title {
   margin-block-end: 25px;
+
   font-size: clamp(0.875rem, 0.6769rem + 0.8451vw, 1.4375rem);
 }
 
 .theme-menu__list {
   display: grid;
   gap: 12px;
+
   padding-inline-start: 20px;
 }
 
 .theme-menu__button {
   position: relative;
+
   display: block;
+
   padding: 0;
+
   border: none;
+
   background-color: transparent;
+
   font-size: var(--accent-font-size, 0.875rem);
   text-transform: inherit;
+
   transition-duration: 0.3s;
   transition-timing-function: ease;
+
   cursor: pointer;
 }
 
 .theme-menu__button::before {
   content: "▶";
+
   position: absolute;
   inset-inline-start: -20px;
   inset-block-start: 0;
+
   opacity: 0;
+
   transform: translateX(0px);
   animation-name: triangle-move;
   animation-direction: alternate;
@@ -101,23 +121,31 @@
 
 .theme-menu__button[disabled] {
   opacity: 0.6;
+
   transition-duration: 0.3s;
   transition-timing-function: ease;
+
   pointer-events: none;
 }
 
 .theme-menu__button:hover {
   opacity: 0.6;
+
   transition-duration: 0.3s;
   transition-timing-function: ease;
 }
 
 .theme-menu__button::after {
   content: "";
+
   position: relative;
+
   display: block;
+
   block-size: 2px;
+
   background-color: var(--main-color, #000);
+
   transition-duration: 0.3s;
   transform: scaleX(0);
   transform-origin: left center;
@@ -125,6 +153,7 @@
 
 .theme-menu__button:focus {
   outline: none;
+
   opacity: 0.6;
 }
 
@@ -135,12 +164,14 @@
 
 .article {
   border: 2px solid var(--main-color, #000);
+
   background-color: var(--bg-color, #fff);
 }
 
 .article__title {
   padding-inline: 10px;
   padding-block: 4.5px 3.5px;
+
   font-weight: 700;
   font-size: var(--main-font-size, 1.125rem);
   line-height: normal;
@@ -150,7 +181,9 @@
 .article__body {
   display: flex;
   flex-direction: column;
+
   padding: 25px;
+
   font-size: var(--main-font-size, 1.125rem);
   line-height: 1.16667;
 }
@@ -165,13 +198,16 @@
 
 .article__img-wrapper {
   position: relative;
+
   border-block: 2px solid var(--main-color, #000);
 }
 
 .article__img {
   vertical-align: middle;
+
   inline-size: 100%;
   block-size: 100%;
+
   object-fit: cover;
   object-position: center;
 }
@@ -208,8 +244,10 @@
   position: absolute;
   inset-block-start: 23px;
   inset-inline-end: min(3%, 25px);
+
   opacity: 0.5;
   mix-blend-mode: hard-light;
+
   color: var(--main-color, #000);
   font-family: var(--font-accent, 'Courier New', monospace);
   font-size: var(--accent-font-size, 0.875rem);
@@ -230,16 +268,22 @@
 
 .card__button-wrapper {
   display: flex;
+
   max-block-size: 38px;
+
   margin-inline: auto 0;
 }
 
 .card__icon-button {
   padding: 0 4px 0 0;
+
   border: 2px solid transparent;
+
   background-color: transparent;
+
   transition-duration: 0.3s;
   transition-timing-function: ease;
+
   cursor: pointer;
 }
 
@@ -249,6 +293,7 @@
 
 .card__icon-button:focus-visible {
   border: 2px solid var(--main-color, #000);
+
   transition-duration: 0.3s;
   transition-timing-function: ease;
 }
@@ -259,11 +304,13 @@
 
 .contour {
   fill: var(--heart-hover, #000);
+
   transition-duration: 0.1s;
 }
 
 .core {
   fill: transparent;
+
   transition-delay: 0.03s;
   transition-duration: 0.3s;
 }
@@ -275,48 +322,56 @@
 
 .like-icon:hover .core {
   fill: var(--heart-hover, #000);
+
   transition-delay: 0s;
   transition-duration: 0.3s;
 }
 
 .like-icon:active .core {
   fill: #FF0000;
+
   transition-delay: 0s;
   transition-duration: 0.3s;
 }
 
 .main-body {
   fill: transparent;
+
   transition-delay: 0s;
   transition-duration: 0.3s;
 }
 
 .like-icon:hover .main-body {
   fill: var(--heart-hover, #000);
+
   transition-delay: 0.05s;
   transition-duration: 0.3s;
 }
 
 .like-icon:active .main-body {
   fill: #FF0000;
+
   transition-delay: 0.05s;
   transition-duration: 0.3s;
 }
 
 .like-icon.is-liked .core {
   fill: #FF0000;
+
   transition-delay: 0s;
   transition-duration: 0.3s;
 }
 
 .like-icon.is-liked .main-body {
   fill: #FF0000;
+
   transition-delay: 0.05s;
   transition-duration: 0.3s;
 }
 
 .like-icon.is-liked .contour {
   fill: #FF0000;
+
   transition-delay: 0.06s;
   transition-duration: 0.3s;
 }
@@ -339,17 +394,24 @@
 
 .button {
   position: relative;
+
   padding: 0;
+
   border: 2px solid var(--main-color, #000);
+
   background-color: var(--bg-color, #fff);
+
   cursor: pointer;
 }
 
 .button::after {
   content: "";
+
   position: absolute;
   inset: 0;
+
   background-color: var(--main-color, #000);
+
   transition-duration: 0.5s;
   transition-timing-function: ease-in-out;
   transform: scaleX(0);
@@ -366,13 +428,16 @@
 
 .button:focus-visible {
   box-shadow: 2px 2px 0 0 var(--main-color, #000);
+
   transition-duration: 0.3s;
 }
 
 .button__text {
   position: relative;
   z-index: 1;
+
   mix-blend-mode: difference;
+
   color: var(--button-text-color, #fff);
   font-family: var(--font-accent, 'Courier New', monospace);
   font-size: var(--accent-font-size, 0.875rem);
@@ -385,7 +450,9 @@
   justify-content: center;
   align-items: center;
   gap: 8px;
+
   max-inline-size: 83vw;
+
   margin: 0 auto;
   padding: 15px 20px;
 }
@@ -397,7 +464,9 @@
 
 .modal__button {
   grid-column: 1 / -1;
+
   inline-size: 100%;
+
   text-transform: uppercase;
 }
 
@@ -408,9 +477,12 @@
 .floppy {
   position: relative;
   z-index: 1;
+
   inline-size: var(--floppy-size, 28px);
   block-size: var(--floppy-size, 28px);
+
   mix-blend-mode: difference;
+
   color: var(--button-text-color, #fff);
 }
 
@@ -419,9 +491,13 @@
   grid-template-columns: auto auto;
   row-gap: 30px;
   column-gap: clamp(12px, 2vw, 20px);
+
   max-inline-size: 357px;
+
   padding: var(--modal-padding-inline, 30px) 30px;
+
   background-color: var(--bg-color, #fff);
+
   color: var(--main-color, #000);
   font-family: var(--font-accent, 'Courier New', monospace);
   font-size: var(--accent-font-size, 0.875rem);
